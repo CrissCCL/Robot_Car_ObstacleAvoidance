@@ -41,9 +41,9 @@ The goal is to provide consistent short-range distance measurements that enable 
 | Pull-up strategy per channel (robust I2C) | ✅ Completed |
 | PCB schematic design | ✅ Completed |
 | PCB routing and layout validation | ✅ Completed |
-| PCB manufacturing + assembly | ⏳ Pending |
-| Firmware: I2C MUX scan test | ⏳ Pending |
-| Firmware: multi-channel VL53L0X reading | ⏳ Pending |
+| PCB manufacturing + assembly | ✅ Completed |
+| Firmware: I2C MUX scan test | ✅ Completed |
+| Firmware: multi-channel VL53L0X reading | ✅ Completed |
 | Robot integration (mounting + wiring) | ⏳ Pending |
 | Obstacle avoidance field tests | ⏳ Pending |
 
