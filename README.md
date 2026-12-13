@@ -106,6 +106,15 @@ The firmware development will include:
   </tr>
 </table>
 
+## ⚡ Physical Prototype
+This device directly integrated into the Robot Car for **full-system validation**.
+
+The following image shows the complete setup of the **prototype version V2**:
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e9bb9bad-5b96-440a-bac5-68d267a7a0a6" alt="MUX I2C" width="500">
+</p>
+
+
 ## ⚠️ Disclaimer
 This repository is shared for **educational and research purposes**.  
 The hardware design and firmware examples are provided **as-is**, without any warranty.
